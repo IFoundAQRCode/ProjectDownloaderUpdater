@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "file": "app-release.apk.enc",
+  "sha256": "527899fbad8545088d348397f4a5479d7913384448757e2b9e31a2ab5bc35313",
+  "publishedAt": "2026-12-30T05:06:39Z",
+  "alg": "RSA-OAEP-SHA256+AES-256-GCM"
+}
